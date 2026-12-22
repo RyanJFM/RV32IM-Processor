@@ -29,6 +29,13 @@ we will be first looking at RV32I<br>
 ## Extension Modules
 
 we will use the extension module of **M (integer math)**<br>
+which will result in **RV32IM**<br>
+
+## R32I refence card
+
+![Image](../media/R32I_refernce_card.png)
+
+
 
 
 
