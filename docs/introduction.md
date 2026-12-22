@@ -35,9 +35,8 @@ which will result in **RV32IM**<br>
 
 ![Image](../media/R32I_refernce_card.png)
 
-
-
-
+> [!NOTICE]
+> we do not have subi because.. we can just do addi with the immediate value beign a negative number this is why we keep the integers as signed
 
 
 
